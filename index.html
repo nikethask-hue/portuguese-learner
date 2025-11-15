@@ -101,4 +101,552 @@
     .pill {
       padding: 5px 11px;
       border-radius: 999px;
-      borde
+      border: 1px dashed rgba(0, 0, 0, 0.07);
+      font-size: 0.78rem;
+      background: rgba(255, 255, 255, 0.9);
+    }
+
+    .hero-note {
+      font-size: 0.8rem;
+      color: #5d6a80;
+      margin-bottom: 14px;
+    }
+
+    .btn-main {
+      border: none;
+      border-radius: 999px;
+      padding: 9px 15px;
+      font-size: 0.9rem;
+      font-weight: 700;
+      background: linear-gradient(135deg, #ff9fb8, #ffc78d);
+      box-shadow: 0 8px 18px rgba(255, 163, 179, 0.6);
+      cursor: pointer;
+      margin-right: 8px;
+    }
+
+    .btn-main:hover {
+      transform: translateY(-1px);
+    }
+
+    .btn-ghost {
+      border-radius: 999px;
+      padding: 8px 13px;
+      font-size: 0.85rem;
+      border: 1px solid rgba(0, 0, 0, 0.06);
+      background: rgba(255, 255, 255, 0.95);
+      cursor: pointer;
+    }
+
+    .section-title {
+      font-weight: 700;
+      font-size: 1rem;
+      margin: 16px 0 4px;
+    }
+
+    .section-sub {
+      font-size: 0.8rem;
+      color: #5d6a80;
+      margin-bottom: 8px;
+    }
+
+    /* AGE LEVELS */
+    .levels {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 10px;
+    }
+
+    .level-card {
+      border-radius: 16px;
+      padding: 9px 11px;
+      background: #ffffff;
+      border: 1px solid rgba(0, 0, 0, 0.05);
+      cursor: pointer;
+      font-size: 0.85rem;
+      text-align: left;
+      transition: 0.2s;
+    }
+
+    .level-card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+    }
+
+    .level-selected {
+      border-color: rgba(154, 156, 255, 0.9);
+      box-shadow: 0 8px 20px rgba(139, 92, 246, 0.25);
+    }
+
+    .level-age-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 2px;
+    }
+
+    .level-age {
+      font-weight: 700;
+      font-size: 0.9rem;
+    }
+
+    .level-emoji {
+      font-size: 1.2rem;
+    }
+
+    .level-extra {
+      font-size: 0.78rem;
+      color: #5d6a80;
+    }
+
+    /* GAME CARDS */
+    .games {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+      gap: 10px;
+      margin-top: 8px;
+    }
+
+    .game-card {
+      border-radius: 16px;
+      padding: 9px 11px;
+      font-size: 0.84rem;
+      cursor: pointer;
+      transition: 0.2s;
+      box-shadow: 0 8px 18px rgba(0, 0, 0, 0.05);
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .game-card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 22px rgba(0, 0, 0, 0.09);
+    }
+
+    .game-preterito { background: linear-gradient(135deg, #b5f5dd, #ecfff6); }
+    .game-imperativo { background: linear-gradient(135deg, #d9d2ff, #f5f1ff); }
+    .game-vocab { background: linear-gradient(135deg, #ffeaa7, #fffaf0); }
+    .game-dialogos { background: linear-gradient(135deg, #ffb6d9, #fff1f7); }
+
+    .game-title-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 4px;
+    }
+
+    .game-title {
+      font-weight: 700;
+    }
+
+    .game-emoji {
+      font-size: 1.3rem;
+    }
+
+    .game-sub {
+      font-size: 0.78rem;
+      color: #4c566a;
+      margin-bottom: 4px;
+    }
+
+    .game-example {
+      font-size: 0.76rem;
+      font-style: italic;
+    }
+
+    /* GAME AREA (ALL IN ONE PAGE) */
+    #game-area {
+      margin-top: 18px;
+      padding: 14px;
+      border-radius: 20px;
+      background: linear-gradient(135deg, rgba(216,248,229,0.95), rgba(254,247,222,0.95));
+      box-shadow: 0 10px 24px rgba(0,0,0,0.08);
+    }
+
+    .game-screen {
+      display: none; /* hidden by default */
+      text-align: center;
+    }
+
+    .game-screen.active {
+      display: block; /* show current game */
+    }
+
+    .game-title-main {
+      font-size: 1.4rem;
+      margin-bottom: 4px;
+    }
+
+    .game-description {
+      font-size: 0.9rem;
+      margin-bottom: 12px;
+      color: #435246;
+    }
+
+    .question {
+      margin: 10px 0;
+      font-size: 1rem;
+    }
+
+    .options {
+      display: grid;
+      gap: 8px;
+      margin: 10px 0 16px;
+    }
+
+    .option-btn {
+      padding: 9px 12px;
+      border-radius: 999px;
+      border: 1px solid #e2d9ff;
+      background: #f9f6ff;
+      cursor: pointer;
+      font-size: 0.9rem;
+      transition: 0.15s;
+    }
+
+    .option-btn:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 6px 14px rgba(0,0,0,0.08);
+    }
+
+    .option-btn.yellow {
+      border-color: #ffe0aa;
+      background: #fff8e8;
+    }
+
+    .option-btn.pink {
+      border-color: #ffd0e5;
+      background: #fff0f8;
+    }
+
+    #feedback {
+      font-size: 0.9rem;
+      margin-bottom: 8px;
+      min-height: 1.2em;
+    }
+
+    .back-info {
+      font-size: 0.8rem;
+      color: #435246;
+    }
+
+    footer {
+      margin-top: 16px;
+      font-size: 0.74rem;
+      color: #5d6a80;
+      display: flex;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .link {
+      text-decoration: underline;
+      text-decoration-style: dotted;
+      cursor: pointer;
+    }
+
+    @media (max-width: 700px) {
+      .page { padding: 14px; }
+      header { flex-direction: column; align-items: flex-start; }
+    }
+  </style>
+</head>
+
+<body>
+  <main class="page">
+    <!-- HEADER -->
+    <header>
+      <div class="brand">
+        <div class="logo">🇵🇹</div>
+        <div>
+          <div class="brand-title">Portu-Ease</div>
+          <div class="brand-sub">Jogos simples para começar português do zero</div>
+        </div>
+      </div>
+      <div class="tag">Nível iniciante (A0–A1)</div>
+    </header>
+
+    <!-- HERO -->
+    <section>
+      <h1>
+        Aprende português com
+        <span class="highlight">jogos rápidos e coloridos</span>.
+      </h1>
+      <p class="subtitle">
+        Escolhe a tua idade e pratica
+        <strong>pretérito</strong>, <strong>imperativo</strong> e vocabulário real de Portugal.
+      </p>
+
+      <div class="pills">
+        <div class="pill">🧸 7–9 anos • palavras simples</div>
+        <div class="pill">🎯 10–12 anos • frases completas</div>
+        <div class="pill">⚡ 13–15 • diálogos rápidos</div>
+        <div class="pill">☕ Adultos • frases do dia a dia</div>
+      </div>
+
+      <div style="margin-bottom:8px;">
+        <button class="btn-main" onclick="document.getElementById('levels').scrollIntoView({behavior:'smooth'});">
+          Começar ▶
+        </button>
+        <button class="btn-ghost" onclick="document.getElementById('games').scrollIntoView({behavior:'smooth'});">
+          Ver jogos
+        </button>
+      </div>
+
+      <div class="hero-note">
+        5 minutos por dia já ajudam — perfeito para pausa de estudo ou café ☕
+      </div>
+    </section>
+
+    <!-- AGE LEVELS -->
+    <section id="levels">
+      <div class="section-title">1. Escolhe a tua idade</div>
+      <div class="section-sub" id="age-text">Nenhuma idade escolhida ainda.</div>
+
+      <div class="levels">
+        <div class="level-card" onclick="selectAge(this, '7–9 anos')">
+          <div class="level-age-row">
+            <span class="level-age">7–9 anos</span>
+            <span class="level-emoji">🧸</span>
+          </div>
+          <div class="level-extra">Palavras, cores e comandos simples.</div>
+        </div>
+
+        <div class="level-card" onclick="selectAge(this, '10–12 anos')">
+          <div class="level-age-row">
+            <span class="level-age">10–12 anos</span>
+            <span class="level-emoji">🎯</span>
+          </div>
+          <div class="level-extra">Frases completas, perguntas e respostas.</div>
+        </div>
+
+        <div class="level-card" onclick="selectAge(this, '13–15 anos')">
+          <div class="level-age-row">
+            <span class="level-age">13–15 anos</span>
+            <span class="level-emoji">⚡</span>
+          </div>
+          <div class="level-extra">Diálogos curtos, verbos e desafios.</div>
+        </div>
+
+        <div class="level-card" onclick="selectAge(this, 'Adulto iniciante')">
+          <div class="level-age-row">
+            <span class="level-age">Adulto iniciante</span>
+            <span class="level-emoji">☕</span>
+          </div>
+          <div class="level-extra">Frases úteis para viver em Portugal.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GAME CARDS -->
+    <section id="games">
+      <div class="section-title">2. Escolhe o jogo de hoje</div>
+      <div class="section-sub">Clica num jogo para abrir o quiz aqui em baixo.</div>
+
+      <div class="games">
+        <div class="game-card game-preterito" onclick="showGame('preterito')">
+          <div class="game-title-row">
+            <span class="game-title">Pretérito perfeito</span>
+            <span class="game-emoji">⏳</span>
+          </div>
+          <div class="game-sub">Frases sobre ontem e “coisas que já fizeste”.</div>
+          <div class="game-example">
+            Ex.: Ontem <strong>comi</strong> pizza. Já <strong>fui</strong> a Lisboa.
+          </div>
+        </div>
+
+        <div class="game-card game-imperativo" onclick="showGame('imperativo')">
+          <div class="game-title-row">
+            <span class="game-title">Imperativo</span>
+            <span class="game-emoji">🗣️</span>
+          </div>
+          <div class="game-sub">Comandos e pedidos educados em português.</div>
+          <div class="game-example">
+            Ex.: <strong>Vem</strong> jogar comigo! <strong>Fala</strong> mais devagar.
+          </div>
+        </div>
+
+        <div class="game-card game-vocab" onclick="showGame('vocab')">
+          <div class="game-title-row">
+            <span class="game-title">Vocabulário do café</span>
+            <span class="game-emoji">🥐</span>
+          </div>
+          <div class="game-sub">Palavras para pastelaria e bebidas.</div>
+          <div class="game-example">
+            Ex.: Um <strong>galão</strong> e um <strong>pastel de nata</strong>, por favor.
+          </div>
+        </div>
+
+        <div class="game-card game-dialogos" onclick="showGame('dialogos')">
+          <div class="game-title-row">
+            <span class="game-title">Mini diálogos</span>
+            <span class="game-emoji">💬</span>
+          </div>
+          <div class="game-sub">Conversas muito simples, com respostas.</div>
+          <div class="game-example">
+            Ex.: “Olá! Tudo bem?” — “<strong>Estou bem, obrigado!</strong>”
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GAME AREA (ALL GAMES BELOW) -->
+    <section id="game-area">
+      <!-- Pretérito -->
+      <div class="game-screen" id="game-preterito">
+        <div class="game-title-main">Pretérito perfeito</div>
+        <div class="game-description">
+          Pratica frases no passado (ontem, semana passada, coisas que já fizeste).
+        </div>
+        <div class="question">
+          Ontem eu ______ um pastel de nata.
+        </div>
+        <div class="options">
+          <button class="option-btn" onclick="checkAnswer('preterito', 'como')">como</button>
+          <button class="option-btn" onclick="checkAnswer('preterito', 'comi')">comi</button>
+          <button class="option-btn" onclick="checkAnswer('preterito', 'comer')">comer</button>
+        </div>
+      </div>
+
+      <!-- Imperativo -->
+      <div class="game-screen" id="game-imperativo">
+        <div class="game-title-main">Imperativo</div>
+        <div class="game-description">
+          Dá comandos e pedidos educados em português.
+        </div>
+        <div class="question">
+          ______ mais devagar, por favor.
+        </div>
+        <div class="options">
+          <button class="option-btn" onclick="checkAnswer('imperativo', 'falo')">falo</button>
+          <button class="option-btn" onclick="checkAnswer('imperativo', 'fala')">fala</button>
+          <button class="option-btn" onclick="checkAnswer('imperativo', 'falar')">falar</button>
+        </div>
+      </div>
+
+      <!-- Vocabulário -->
+      <div class="game-screen" id="game-vocab">
+        <div class="game-title-main">Vocabulário do café</div>
+        <div class="game-description">
+          Aprende palavras para pastelaria e café em Portugal.
+        </div>
+        <div class="question">
+          No café, eu digo: “Queria um ______ e um pastel de nata, por favor.”
+        </div>
+        <div class="options">
+          <button class="option-btn yellow" onclick="checkAnswer('vocab', 'galão')">galão</button>
+          <button class="option-btn yellow" onclick="checkAnswer('vocab', 'carro')">carro</button>
+          <button class="option-btn yellow" onclick="checkAnswer('vocab', 'cão')">cão</button>
+        </div>
+      </div>
+
+      <!-- Diálogos -->
+      <div class="game-screen" id="game-dialogos">
+        <div class="game-title-main">Mini diálogos</div>
+        <div class="game-description">
+          Completa conversas muito simples do dia a dia.
+        </div>
+        <div class="question">
+          — Olá! Tudo bem?<br>
+          Qual é a melhor resposta?
+        </div>
+        <div class="options">
+          <button class="option-btn pink" onclick="checkAnswer('dialogos', 'bem')">Estou bem, obrigado!</button>
+          <button class="option-btn pink" onclick="checkAnswer('dialogos', 'mal')">Não sei.</button>
+          <button class="option-btn pink" onclick="checkAnswer('dialogos', 'estranho')">Pastel de nata!</button>
+        </div>
+      </div>
+
+      <!-- Shared feedback text -->
+      <div id="feedback"></div>
+      <div class="back-info">
+        Clica noutro jogo acima para mudar de quiz.
+      </div>
+    </section>
+
+    <footer>
+      <span>Portu-Ease • Feito para principiantes em português.</span>
+      <span class="link" onclick="window.scrollTo({top:0,behavior:'smooth'});">Voltar ao topo ↑</span>
+    </footer>
+  </main>
+
+  <script>
+    let selectedAge = null;
+
+    function selectAge(card, label) {
+      selectedAge = label;
+
+      var all = document.querySelectorAll(".level-card");
+      for (var i = 0; i < all.length; i++) {
+        all[i].classList.remove("level-selected");
+      }
+      card.classList.add("level-selected");
+
+      var text = document.getElementById("age-text");
+      if (text) {
+        text.textContent = "Idade escolhida: " + label + ". Agora escolhe um jogo.";
+      }
+    }
+
+    function showGame(type) {
+      // hide all game screens
+      var screens = document.querySelectorAll(".game-screen");
+      for (var i = 0; i < screens.length; i++) {
+        screens[i].classList.remove("active");
+      }
+
+      // clear feedback
+      var feedback = document.getElementById("feedback");
+      if (feedback) feedback.textContent = "";
+
+      // show selected game
+      var id = "game-" + type;
+      var gameEl = document.getElementById(id);
+      if (gameEl) {
+        gameEl.classList.add("active");
+        document.getElementById("game-area").scrollIntoView({ behavior: "smooth", block: "start" });
+      }
+    }
+
+    function checkAnswer(game, answer) {
+      var feedback = document.getElementById("feedback");
+      if (!feedback) return;
+
+      if (game === "preterito") {
+        if (answer === "comi") {
+          feedback.textContent = "✅ Muito bem! “Ontem eu comi um pastel de nata.”";
+        } else {
+          feedback.textContent = "❌ Quase! No passado usamos “eu comi”.";
+        }
+      }
+
+      if (game === "imperativo") {
+        if (answer === "fala") {
+          feedback.textContent = "✅ Perfeito! “Fala mais devagar, por favor.”";
+        } else {
+          feedback.textContent = "❌ Ainda não. No imperativo aqui é “Fala...”.";
+        }
+      }
+
+      if (game === "vocab") {
+        if (answer === "galão") {
+          feedback.textContent = "✅ Muito bem! “Queria um galão e um pastel de nata, por favor.”";
+        } else {
+          feedback.textContent = "❌ Não é essa palavra. No café pedimos um “galão”.";
+        }
+      }
+
+      if (game === "dialogos") {
+        if (answer === "bem") {
+          feedback.textContent = "✅ Ótimo! “Estou bem, obrigado!” é a resposta natural.";
+        } else {
+          feedback.textContent = "❌ Essa resposta é estranha aqui. Tenta outra vez.";
+        }
+      }
+    }
+
+    // Show one game by default (optional)
+    showGame("preterito");
+  </script>
+</body>
+</html>
